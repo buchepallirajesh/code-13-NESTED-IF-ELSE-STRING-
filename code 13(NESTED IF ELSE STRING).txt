@@ -1,0 +1,21 @@
+#include<stdio.h>
+#include<string.h>
+int main(){
+    char name[30];
+    int age;
+    printf("Enter Your name:");
+    scanf("%s",name);
+    printf("Enter your age:");
+    scanf("%d",&age);
+    if(strcmp(name,"Rajesh")==0){
+        printf("He studies in Sree Rama Engineering College\n");
+        if(age==21)
+        printf("Sret student\n");
+    }else{
+        printf("not a sret student\n");
+    }
+    {
+        printf("NESTED IF ELSE STRING");
+    }
+    return 0;
+}
